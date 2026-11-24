@@ -4,8 +4,8 @@ Version 1
 
 
 # You have to correct this surounding sphere:
-SurroundingSphere 89  0.0  0.0  -40.0  89.0
-ShowSurroundingSphere  false
+SurroundingSphere 40  0.0  0.0  0.0  40.0
+ShowSurroundingSphere  true
 
 # Added to avoid rounding errors in nuclearizer
 DetectorSearchTolerance 0.00001

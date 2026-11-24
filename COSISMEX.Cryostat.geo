@@ -7,7 +7,7 @@ Telescope.Material vacuum
 Telescope.Visibility 1
 Telescope.Color 67
 #Telescope.Shape MainBlockMinusCorner1
-Telescope.Shape BRIK {CryostatOuterX} {CryostatOuterY} {CryostatOuterZ + CryoLidZ + CryoBaseStageZ}  
+Telescope.Shape BRIK {CryostatOuterX} {CryostatOuterY} {CryostatOuterZ + CryoLidZ + CryoBaseStageZ}
 Telescope.Position 0.0 0.0 {-ShieldedHeight -.71 - BGOBotZ + 2*CryoBaseZ+ CryoBaseStageZ + CryostatOuterZ + CryoLidZ + 2*1.605}
 #Telescope.Position 0.0 0.0 {-ShieldedHeight+ 2*CryoBaseZ+ CryoBaseStageZ + CryostatOuterZ + CryoLidZ + 2*1.605}
 Telescope.Mother ShieldedTelescope
@@ -453,7 +453,7 @@ FeedthroughAssem8.Position {-CryostatOuterX+5.156+5.483} {-CryostatOuterY+Feedth
 FeedthroughAssem8.Mother Cryostat_Interior
 
 
-# now add in the epoxy 
+# now add in the epoxy
 Volume FeedthroughEpoxy
 FeedthroughEpoxy.Material Epoxy
 FeedthroughEpoxy.Visibility 0
@@ -560,7 +560,7 @@ Cryostat_Stage_Al.Mother Cryostat_Stage_Ni
 
 #Volume ColdfingerBase
 #ColdfingerBase.Material ColdfingerMaterial
-#ColdfingerBase.Visibility 1 
+#ColdfingerBase.Visibility 1
 #ColdfingerBase.Color 51
 #ColdfingerBase.Shape BRIK  { 0.5*ColdfingerDepth } { 0.5*ColdfingerLength } { 0.5*ColdfingerBaseHeight }
 #ColdfingerBase.Position 0 0 { ColdfingerBasePosZ + 0.5*ColdfingerBaseHeight }
@@ -594,7 +594,7 @@ Constant DHB_IRShield_Gap  0.05
 
 Volume DHB_AlongY
 DHB_AlongY.Material al6061
-DHB_AlongY.Visibility 1 
+DHB_AlongY.Visibility 1
 DHB_AlongY.Color 1
 DHB_AlongY.Shape BRIK DHB_HalfWidth_AlongY {0.5*IRShieldY} DHB_HalfHeight
 
@@ -673,7 +673,7 @@ DHB_CentStrucArms_NegY.Position 0.0 {- 0.5*IRShieldY + DHB_HalfWidth_AlongX + DH
 DHB_CentStrucArms_NegY.Mother Cryostat_Interior
 
 
-#Now need to add the added mass that are at the top of the arms. 
+#Now need to add the added mass that are at the top of the arms.
 #This should also be the material of aluminum 7075
 Volume DHB_CentStrucArmsTabs
 DHB_CentStrucArmsTabs.Material al7075
@@ -710,7 +710,7 @@ DHB_DetSidePost_NegX.Mother Cryostat_Interior
 #Detector spider and stack skewer in the center of the holder base
 #The spider is Al7075 while the rods are 304 stainless steel
 Volume DHB_SkewBaseBlock
-DHB_SkewBaseBlock.Material al7075 
+DHB_SkewBaseBlock.Material al7075
 DHB_SkewBaseBlock.Visibility 1
 DHB_SkewBaseBlock.Color 7
 DHB_SkewBaseBlock.Shape BRIK 0.5715 0.3685 0.413
@@ -772,7 +772,7 @@ DHB_Skewer4.Mother Cryostat_Interior
 
 #Spider
 #removing for now because its causing problems
-Shape BRIK SpiderBlock 
+Shape BRIK SpiderBlock
 SpiderBlock.Parameters 2.0385 0.9145 0.1015
 Shape TUBS Rod_Hole1
 Rod_Hole1.Parameters 0.0 0.3 0.11 0.0 360.0
@@ -780,9 +780,9 @@ Orientation Rod_Hole1_Ori
 Rod_Hole1_Ori.Position 1.7215 0.5975 0.0
 
 Shape Subtraction SpiderBlockMinusHole1
-SpiderBlockMinusHole1.Parameters SpiderBlock Rod_Hole1 Rod_Hole1_Ori 
+SpiderBlockMinusHole1.Parameters SpiderBlock Rod_Hole1 Rod_Hole1_Ori
 
-Shape TUBS Rod_Hole2 
+Shape TUBS Rod_Hole2
 Rod_Hole2.Parameters 0.0 0.3 0.11 0.0 360.0
 Orientation Rod_Hole2_Ori
 Rod_Hole2_Ori.Position -1.7215 0.5975 0.0
@@ -885,40 +885,55 @@ For Z NLayers { DetZPos + 2.566*2 } {-2.5660}
 
   Detector_Q0_L%Z.Mother Cryostat_Interior
   Detector_Q0_L%Z.Rotation 180.0 0.0 0.0
-  Detector_Q0_L%Z.Position {-DetX - DetXHalfGap} {DetY + DetYHalfGap} {$Z}
+  #Detector_Q0_L%Z.Position {-DetX - DetXHalfGap} {DetY + DetYHalfGap} {$Z}
 
   Detector_Q1_L%Z.Mother Cryostat_Interior
   Detector_Q1_L%Z.Rotation 0.0 0.0 0.0
-  Detector_Q1_L%Z.Position {-DetX - DetXHalfGap} {-(DetY + DetYHalfGap)} {$Z}
+  #Detector_Q1_L%Z.Position {-DetX - DetXHalfGap} {-(DetY + DetYHalfGap)} {$Z}
 
   Detector_Q2_L%Z.Mother Cryostat_Interior
   Detector_Q2_L%Z.Rotation 180.0 0.0 180.0
-  Detector_Q2_L%Z.Position {DetX + DetXHalfGap} {-(DetY + DetYHalfGap)} {$Z}
+  #Detector_Q2_L%Z.Position {DetX + DetXHalfGap} {-(DetY + DetYHalfGap)} {$Z}
 
   Detector_Q3_L%Z.Mother Cryostat_Interior
   Detector_Q3_L%Z.Rotation 0.0 0.0 180.0
-  Detector_Q3_L%Z.Position {DetX + DetXHalfGap} {DetY+DetYHalfGap} {$Z}
+  #Detector_Q3_L%Z.Position {DetX + DetXHalfGap} {DetY+DetYHalfGap} {$Z}
 
 Done
 
 # Indexing starts at 1, so we need to add the L0 detectors outside of a for loop
 Detector_Q0_L0.Mother Cryostat_Interior
 Detector_Q0_L0.Rotation 180.0 0.0 0.0
-Detector_Q0_L0.Position {-DetX - DetXHalfGap} {DetY + DetYHalfGap} {DetZPos + 2.566*3}
+#Detector_Q0_L0.Position {-DetX - DetXHalfGap} {DetY + DetYHalfGap} {DetZPos + 2.566*3}
 
 Detector_Q1_L0.Mother Cryostat_Interior
 Detector_Q1_L0.Rotation 0.0 0.0 0.0
-Detector_Q1_L0.Position {-DetX - DetXHalfGap} {-(DetY + DetYHalfGap)} {DetZPos + 2.566*3}
+#Detector_Q1_L0.Position {-DetX - DetXHalfGap} {-(DetY + DetYHalfGap)} {DetZPos + 2.566*3}
 
 Detector_Q2_L0.Mother Cryostat_Interior
 Detector_Q2_L0.Rotation 180.0 0.0 180.0
-Detector_Q2_L0.Position {DetX + DetXHalfGap} {-(DetY + DetYHalfGap)} {DetZPos + 2.566*3}
+#Detector_Q2_L0.Position {DetX + DetXHalfGap} {-(DetY + DetYHalfGap)} {DetZPos + 2.566*3}
 
 Detector_Q3_L0.Mother Cryostat_Interior
 Detector_Q3_L0.Rotation 0.0 0.0 180.0
-Detector_Q3_L0.Position {DetX + DetXHalfGap} {DetY+DetYHalfGap} {DetZPos + 2.566*3}
+#Detector_Q3_L0.Position {DetX + DetXHalfGap} {DetY+DetYHalfGap} {DetZPos + 2.566*3}
 
-
+Detector_Q0_L0.Position {-6.257489062500001} {4.530790625} {3.9537101562500006}
+Detector_Q1_L0.Position {-6.248237500000002} {-4.4700359375000005} {3.9214351562500007}
+Detector_Q2_L0.Position {6.226478124999996} {-4.461687500000002} {3.98174921875}
+Detector_Q3_L0.Position {6.216807031249999} {4.4925625} {3.9130148437499983}
+Detector_Q0_L1.Position {-6.224202343749999} {4.54342265625} {1.3178812500000003}
+Detector_Q1_L1.Position {-6.266767187500002} {-4.47716953125} {1.2829124999999997}
+Detector_Q2_L1.Position {6.296946093750001} {-4.497546874999999} {1.3337593749999999}
+Detector_Q3_L1.Position {6.285323437499999} {4.523044531250001} {1.2927539062500002}
+Detector_Q0_L2.Position {-6.2482453125} {4.531204687499998} {-1.2923984375000002}
+Detector_Q1_L2.Position {-6.271649218750002} {-4.476794531249999} {-1.3590523437500002}
+Detector_Q2_L2.Position {6.240033593749998} {-4.457190624999999} {-1.3280875}
+Detector_Q3_L2.Position {6.257177343750001} {4.501475781250001} {-1.3685210937499999}
+Detector_Q0_L3.Position {-6.2344195312499995} {4.5255421875} {-3.97299765625}
+Detector_Q1_L3.Position {-6.235103906249999} {-4.508689843749999} {-4.0374476562499995}
+Detector_Q2_L3.Position {6.263730468750001} {-4.472249999999999} {-3.9613351562500005}
+Detector_Q3_L3.Position {6.293910156250003} {4.50697265625} {-4.010224999999999}
 
 
 ##########################################################
@@ -936,7 +951,7 @@ Detector_Q3_L0.Position {DetX + DetXHalfGap} {DetY+DetYHalfGap} {DetZPos + 2.566
 Shape BRIK IRShieldY_Block
 IRShieldY_Block.Parameters { 0.5*IRShieldX } { 0.5 * IRShieldThickness } { 0.5 * IRShieldZ }
 Shape BRIK IRShield_Hole1
-IRShield_Hole1.Parameters { 0.5*IRShieldHoleX} { 0.5*IRShieldThickness+.01} {0.5*IRShieldHoleZ} 
+IRShield_Hole1.Parameters { 0.5*IRShieldHoleX} { 0.5*IRShieldThickness+.01} {0.5*IRShieldHoleZ}
 Orientation IRShield_Hole1Ori
 IRShield_Hole1Ori.Position {(0.5*IRShieldX)- (0.5*IRShieldHoleX)-2.774 } {0.0} {( 0.5 * IRShieldZ)-(0.5*IRShieldHoleZ)-0.927 }
 
@@ -1416,7 +1431,7 @@ IRShieldTopAu.Mother Cryostat_Interior
 
 Constant IRShieldTopGapXY { 0.5 * 1.27 }
 Constant IRShieldTopHoleSizeX  10.28
-Constant IRShieldTopHoleSizeY   8.44 
+Constant IRShieldTopHoleSizeY   8.44
 
 
 #Volume IRShieldTopHole
@@ -1786,5 +1801,3 @@ Flexure4.Mother Cryostat_Interior
 
 
 #moved the Ribbon Cable Guards to the ACS model
-
-
