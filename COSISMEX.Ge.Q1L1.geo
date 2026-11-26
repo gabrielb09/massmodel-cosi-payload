@@ -58,7 +58,7 @@ GeWafer_Q1_L1.Visibility 1
 GeWafer_Q1_L1.Color 4
 GeWafer_Q1_L1.Shape ActiveWafer_Q1_L1
 GeWafer_Q1_L1.Mother Detector_Q1_L1
-GeWafer_Q1_L1.Position {-0.6555 + Xshift} {0.0 + Yshift} {Zshift}
+GeWafer_Q1_L1.Position {0.0} {0.0} {0.0}
 
 # GuardRing detector volume
 Volume GeWaferGuardRing_Q1_L1
@@ -66,7 +66,7 @@ GeWaferGuardRing_Q1_L1.Material active_ge_recoil
 GeWaferGuardRing_Q1_L1.Visibility 1
 GeWaferGuardRing_Q1_L1.Color 3
 GeWaferGuardRing_Q1_L1.Shape GuardRing_Q1_L1
-GeWaferGuardRing_Q1_L1.Position  {-0.6555 + Xshift} {0.0 + Yshift} {Zshift}
+GeWaferGuardRing_Q1_L1.Position {0.0} {0.0} {0.0}
 GeWaferGuardRing_Q1_L1.Mother Detector_Q1_L1
 
 
@@ -447,7 +447,7 @@ AlBar_Q1_L1.Mother Detector_Q1_L1
 #AlSideMinusH1.Parameters AlSide1_Block AlSide1H1 AlSide1_Ori
 
 #Space for Detector Handle
-#Shape TRD1 AlSideH2 
+#Shape TRD1 AlSideH2
 #AlSideH2.Parameters 1.569 2.948 0.1245 0.365
 #Orientation AlSideH2_Ori
 #AlSideH2_Ori.Position 0.0635 0.553 -0.466
@@ -465,7 +465,7 @@ AlBar_Q1_L1.Mother Detector_Q1_L1
 #AlSide1.Mother Detector_Q1_L1
 #AlSide1.Position {-5.307+Xshift}  {-0.547+Yshift}  0.206
 
-#Updating this to be a boolean shape 
+#Updating this to be a boolean shape
 
 Shape BRIK LV_Block_Q1_L1
 LV_Block_Q1_L1.Parameters 4.661 1.552 0.0795
@@ -756,7 +756,7 @@ In_PassAlNi2_Q1_L1.Position {-5.096+Xshift} {0.0+Yshift} {{-DetectorHeight_Q1_L1
 #Dummy approximation of the detector clamps
 # 4130 Steel
 Shape Brik BigClamp_Q1_L1
-BigClamp_Q1_L1.Parameters 3.041 0.3175 0.178 
+BigClamp_Q1_L1.Parameters 3.041 0.3175 0.178
 Shape Brik SmallClamp1_Q1_L1
 SmallClamp1_Q1_L1.Parameters 0.0255 0.3175 0.2685
 Orientation SmallClamp1Ori_Q1_L1
@@ -792,7 +792,7 @@ DetClamp2_Q1_L1.Rotation 0.0 0.0 90.0
 DetClamp2_Q1_L1.Position {-5.253+Xshift}  {0.0+Yshift}  {-1.048+Zshift}
 DetClamp2_Q1_L1.Mother Detector_Q1_L1
 
-#Dummy approximation of the preload hardware 
+#Dummy approximation of the preload hardware
 # 304 Stainless Steel
 Volume Preload_Q1_L1
 Preload_Q1_L1.Material steel_304
@@ -832,5 +832,3 @@ Preload4_Q1_L1.Mother Detector_Q1_L1
 
 #ScrewDummy2.Mother Detector_Q1_L1
 #ScrewDummy2.Position  {4.5+Xshift}  {3.0+Yshift}  -0.45
-
-
